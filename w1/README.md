@@ -1,12 +1,17 @@
 # DG111 — [อิทธิกร หมื่นแก้ว]
+
 **รหัสนักศึกษา:** [629110178]
 **อาจารย์:** [อาจารย์เอ็มเทพซ่า]
+
 ## วิธี Build และ Run
+
 ```bash
 gcc hello.c -o hello
 ./hello
 ```
+
 ## สิ่งที่ทาได้แล้ว
-- [x] ติดตั้ง environment
-- [x] Hello World สาเร็จ
+
+- [X] ติดตั้ง environment
+- [X] Hello World สาเร็จ
 - [ ] Variables (สัปดาห์หน้า)
