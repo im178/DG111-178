@@ -3,6 +3,7 @@
 int main()
 {
     int attack_power, defense, hit_number;
+    int HP = 500;
     printf("=== COMBAT SIMULATOR ===\n");
     printf("Enter Damage: ");
     scanf("%d", &attack_power);
@@ -10,6 +11,7 @@ int main()
     scanf("%d", &defense);
     printf("Enter Hit Number: ");
     scanf("%d", &hit_number);
+    printf("enemy HP: %d\n", HP);
 
     int base_damage = attack_power - defense;
     int damage;
@@ -24,6 +26,9 @@ int main()
         damage = base_damage;
         printf("Normal Hit! Damage: %d\n", damage);
     }
+
+    HP -= damage;
+    printf("enemy HP: %d\n", HP);
 
     return 0;
 }
